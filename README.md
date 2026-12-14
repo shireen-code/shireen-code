@@ -1,5 +1,5 @@
 👋 Hi, I'm Shreen Fatima
-🎯 Frontend Developer | Business Analyst | Aspiring BI Analyst
+🎯 Frontend Developer 
 
 I build clean, responsive user interfaces and translate business needs into clear requirements and workflows. My portfolio showcases frontend engineering work alongside business analysis projects — from Angular/React applications to BRDs, process maps, and data dashboards.
 
@@ -31,4 +31,3 @@ I build clean, responsive user interfaces and translate business needs into clea
 📧 Email: [shireenfatima1213@gmail.com]
 🌐 Full Portfolio: https://github.com/shireen-code
 
-#️⃣ Actively Exploring Opportunities | Frontend Developer | Business Analyst | UI/UX | Process Improvement | Data-Driven Decisions
